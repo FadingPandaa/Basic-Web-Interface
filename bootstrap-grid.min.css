@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+ 
+
+<!--Button to open the privacy-->
+    <a href="@Url.Action("Privacy","Home")">Privacy </a>
+<a href="@Url.Action("About","Home")">About </a>
+<a href="@Url.Action("Contact","Home")">contact us for more info</a>
+
+
